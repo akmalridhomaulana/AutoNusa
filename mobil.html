@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobil</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #0f0f0f;
+            color: white;
+        }
+
+        nav {
+            background: rgba(0,0,0,0.8);
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #ccc;
+            margin: 0 15px;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        nav a:hover {
+            color: #00eaff;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .car-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+            gap: 30px;
+            padding: 20px;
+        }
+
+        .card {
+            background: #111;
+            border-radius: 15px;
+            transition: all 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 15px;
+        }
+
+        .card h3 {
+            color: #00eaff;
+            margin: 10px;
+        }
+
+        .card p {
+            margin: 0 10px;
+        }
+
+        .price {
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        /* Kode Responsif HP */
+    @media (max-width: 600px) {
+        h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .car-container {
+            grid-template-columns: 1fr;
+            padding: 15px;
+            gap: 15px;
+        }
+
+        .card h3 {
+            font-size: 20px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 10px;
+        }
+
+        nav a {
+            margin: 5px 10px;
+            font-size: 14px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+    }
+    </style>
+</head>
+<body>
+    <nav>
+  <a href="index.html">Home</a>
+  <a href="mobil.html">Mobil</a>
+  <a href="kontak.html">Kontak</a>
+</nav>
+
+<section>
+  <h1>Koleksi Mobil</h1>
+
+  <div class="car-container">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1549924231-f129b911e442">
+      <h3>Lamborghini Aventador</h3>
+      <p>Supercar dengan tenaga luar biasa.</p>
+      <div class="price">Rp 12 Miliar</div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d">
+      <h3>Ferrari 488</h3>
+      <p>Desain sporty dan performa tinggi.</p>
+      <div class="price">Rp 10 Miliar</div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70">
+      <h3>Rolls Royce Ghost</h3>
+      <p>Kemewahan tingkat tinggi.</p>
+      <div class="price">Rp 15 Miliar</div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1493238792000-8113da705763">
+      <h3>Mercedes S-Class</h3>
+      <p>Elegan dan nyaman.</p>
+      <div class="price">Rp 3 Miliar</div>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

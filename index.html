@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: black;
+            color: white;
+        }
+
+        nav {
+            background: rgba(0,0,0,0.8);
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #ccc;
+            margin: 0 15px;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        nav a:hover {
+            color: #00eaff;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        #home {
+            height: 100vh;
+            background: url('https://images.unsplash.com/photo-1619767886558-efdc259cde1a') no-repeat center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 60px;
+            color: #00eaff;
+        }
+
+        .btn {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #00eaff;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            box-shadow: 5px 5px 5px rgb(0, 234, 255,0.7);
+            transition: all 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-10px);
+            box-shadow: none;
+        }
+
+        /* Reponsif HP*/
+    @media (max-width: 768px) {
+        h1 {
+            font-size: 40px;
+            padding: 0 20px;
+        }
+
+        #home p {
+            font-size: 16px;
+            padding: 0 30px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            margin: 5px 10px;
+            font-size: 14px;
+        }
+
+        .btn {
+            padding: 12px 30px;
+        }
+    }
+    </style>
+</head>
+<body>
+    
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="mobil.html">Mobil</a>
+        <a href="kontak.html">Kontak</a>
+    </nav>
+
+    <section id="home">
+        <h1>AUTONUSA</h1>
+        <p>Temukan mobil impian Anda dengan performa & kelas terbaik</p>
+        <a href="mobil.html"><button class="btn">Lihat Koleksi</button></a>
+    </section>
+
+</body>
+</html>
